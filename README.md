@@ -11,10 +11,10 @@
 
 > A day without laughter is a day wasted. — Charlie Chaplin
 
-The date is `Fri, 25 Dec 2026` and today's comic is `vibe check` by [turnoff.us](https://turnoff.us)
+The date is `Sat, 26 Dec 2026` and today's comic is `vibe check` by [turnoff.us](https://turnoff.us)
 
 <p align="center">
-  <img src="http://turnoff.us/image/en/vibe-check.png" alt="latest_post" style="width: 60%; min-width: 200px;" />
+  <img src="https://turnoff.us/image/en/vibe-check.png" alt="latest_post" style="width: 60%; min-width: 200px;" />
 </p>
 
 ---
