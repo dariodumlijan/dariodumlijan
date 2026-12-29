@@ -11,10 +11,10 @@
 
 > A day without laughter is a day wasted. — Charlie Chaplin
 
-The date is `Mon, 28 Dec 2026` and today's comic is `the original sin` by [turnoff.us](https://turnoff.us)
+The date is `Tue, 29 Dec 2026` and today's comic is `2027 CSS Bingo` by [comiCSS](https://comicss.art)
 
 <p align="center">
-  <img src="https://turnoff.us/image/en/the-original-sin.png" alt="latest_post" style="width: 60%; min-width: 200px;" />
+  <img src="https://comicss.art/comics/279/bingo.png" alt="latest_post" style="width: 60%; min-width: 200px;" />
 </p>
 
 ---
