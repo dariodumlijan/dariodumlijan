@@ -11,7 +11,7 @@
 
 > A day without laughter is a day wasted. — Charlie Chaplin
 
-The date is `Thu, 31 Dec 2026` and today's comic is `tokenmaxxing` by [turnoff.us](https://turnoff.us)
+The date is `Fri, 01 Jan 2027` and today's comic is `tokenmaxxing` by [turnoff.us](https://turnoff.us)
 
 <p align="center">
   <img src="https://turnoff.us/image/en/tokenmaxxing.png" alt="latest_post" style="width: 60%; min-width: 200px;" />
